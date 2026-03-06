@@ -26,4 +26,4 @@ csemege, világospiros: kellemes fűszeres illatú, zamatos, alig érezhetően c
 édes-nemes: A csemegénél sötétebb árnyalatú, zamatos, kissé csípős, kellemes ízű és közepes őrlésű paprika.
 félédes: Az édes-nemesnél világosabb, tompább színű, jellemzően fűszeres, kellemesen csípős, közepes őrlésű.
 rózsa: Eléggé csípős, piros színű, közepes őrlésű.
-erős: A sárgától a barnáspiros színig változó színű, erősen csípős, középfinom őrlésű. h
+erős: A sárgától a barnáspiros színig változó színű, erősen csípős, középfinom őrlésű. 
